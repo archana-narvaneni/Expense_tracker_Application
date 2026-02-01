@@ -1,0 +1,16 @@
+<h2>{{ isLogin ? 'Login' : 'Register' }}</h2>
+
+<input [(ngModel)]="user.username" placeholder="Username" />
+<br /><br />
+<input type="password" [(ngModel)]="user.password" placeholder="Password" />
+<br /><br />
+
+<button (click)="submit()">
+  {{ isLogin ? 'Login' : 'Register' }}
+</button>
+
+<button (click)="toggle()">
+  {{ isLogin ? 'Go to Register' : 'Go to Login' }}
+</button>
+
+<p style="color:red">{{ message }}</p>
